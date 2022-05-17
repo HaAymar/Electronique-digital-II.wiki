@@ -32,6 +32,8 @@ Charles Parmentier: Le projet a été une nouvelle occasion de travailler en gro
 # Annexes
 
 ## Les schémas électroniques (logique et PCB): 
+https://github.com/HaAymar/Electronique-digital-II/blob/main/projectElectro.brd
+https://github.com/HaAymar/Electronique-digital-II/blob/main/projectElectro.sch
 
 ## Les codes C (PIC) et Python:
 https://github.com/HaAymar/Electronique-digital-II/blob/main/code_en_c.txt
