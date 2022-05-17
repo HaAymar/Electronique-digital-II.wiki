@@ -33,6 +33,8 @@ Serge KOUVAHE: Malgré l'investissement  notre projet n'a pas abouti au résulta
 
 Blervaque Thomas: Bien que le projet final n'est pas fonctionnel, ce projet m'a permis de comprendre et de mettre en pratique les concepts de la création d'une puce pour la réalisation d'un projet électronique.
 
+* Hakizimana Aymar Davy: Ce projet était très intéressant pour moi car il couvre presque tout ce qu'on a vu en IT ("progra en C", "progra en Python) notre plaque ne fonctionne malheureusement pas, mais nous avons essayé de faire de notre mieux pour la rendre fonctionnelle, mais nous avons réalisé que notre PCB n'a pas été fait correctement. 
+
 # Annexes
 
 ## Les schémas électroniques (logique et PCB): 
