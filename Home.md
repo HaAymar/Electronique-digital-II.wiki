@@ -27,7 +27,8 @@ Nous nous sommes servis de l'outil 'trello' afin de gérer la répartition des t
 (to do: Une conclusion technique de groupe et des conclusions personnelles
 sur le déroulement et les apprentissages)
 
-Charles Parmentier: Le projet a été une nouvelle occasion de travailler en groupe et de chercher des solutions ensemble. Nos compétences et notre expérience dans la gestion de projet nous ont permis d'utiliser les outils tels que Trello ou Github, Teams de manière efficace. Pour conclure le projet m'a permis de découvrir concrètement les étapes de réalisation d'un produit électronique en y appliquant des notions théoriques vue aux cours.
+#### Charles Parmentier:<br>
+Le projet a été une nouvelle occasion de travailler en groupe et de chercher des solutions ensemble. Nos compétences et notre expérience dans la gestion de projet nous ont permis d'utiliser les outils tels que Trello ou Github, Teams de manière efficace. Pour conclure le projet m'a permis de découvrir concrètement les étapes de réalisation d'un produit électronique en y appliquant des notions théoriques vue aux cours.
 
 #### Serge KOUVAHE:<br>
 Malgré l'investissement  notre projet n'a pas abouti au résultat souhaité. Nous avons butté sur le C et on a essayé en vain de debugger notre code.
