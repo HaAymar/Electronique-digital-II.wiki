@@ -1,4 +1,4 @@
-Welcome to the Electronique-digital-II wiki!
+
 
 # Rapport Final
 
@@ -22,6 +22,8 @@ Welcome to the Electronique-digital-II wiki!
 
 (to do: Une conclusion technique de groupe et des conclusions personnelles
 sur le déroulement et les apprentissages)
+
+Charles Parmentier: Le projet a été une nouvelle occasion de travailler en groupe et de chercher des solutions ensemble. Nos compétences et notre expérience dans la gestion de projet nous ont permis d'utiliser les outils tels que Trello ou Github, Teams de manière efficace. Pour conclure le projet m'a permis de découvrir concrètement les étapes de réalisation d'un produit électronique en y appliquant des notions théoriques vue aux cours.
 
 # Annexes
 
