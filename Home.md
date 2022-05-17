@@ -31,6 +31,8 @@ Charles Parmentier: Le projet a été une nouvelle occasion de travailler en gro
 
 Serge KOUVAHE: Malgré l'investissement  notre projet n'a pas abouti au résultat souhaité. Nous avons butté sur le C et on a essayé en vain de debugger notre code.
 
+Blervaque Thomas: Bien que le projet final n'est pas fonctionnel, ce projet m'a permis de comprendre et de mettre en pratique les concepts de la création d'une puce pour la réalisation d'un projet électronique.
+
 # Annexes
 
 ## Les schémas électroniques (logique et PCB): 
