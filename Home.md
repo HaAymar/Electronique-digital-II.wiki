@@ -15,6 +15,10 @@
 
 ## Répartition des tâches:
 
+Nous nous sommes servis de l'outil 'trello' afin de gérer la répartition des tâches entre les membres du groupe:
+
+ - https://trello.com/b/3xgmVqK8/projet-elec
+
 ## Les limites du système, les améliorations à y apporter: 
 
 
