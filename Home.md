@@ -29,11 +29,11 @@ sur le déroulement et les apprentissages)
 
 Charles Parmentier: Le projet a été une nouvelle occasion de travailler en groupe et de chercher des solutions ensemble. Nos compétences et notre expérience dans la gestion de projet nous ont permis d'utiliser les outils tels que Trello ou Github, Teams de manière efficace. Pour conclure le projet m'a permis de découvrir concrètement les étapes de réalisation d'un produit électronique en y appliquant des notions théoriques vue aux cours.
 
-Serge KOUVAHE: Malgré l'investissement  notre projet n'a pas abouti au résultat souhaité. Nous avons butté sur le C et on a essayé en vain de debugger notre code.
+* <b>Serge KOUVAHE<b><br>: Malgré l'investissement  notre projet n'a pas abouti au résultat souhaité. Nous avons butté sur le C et on a essayé en vain de debugger notre code.
 
-Blervaque Thomas: Bien que le projet final n'est pas fonctionnel, ce projet m'a permis de comprendre et de mettre en pratique les concepts de la création d'une puce pour la réalisation d'un projet électronique.
+* <b>Blervaque Thomas<b><br>: Bien que le projet final n'est pas fonctionnel, ce projet m'a permis de comprendre et de mettre en pratique les concepts de la création d'une puce pour la réalisation d'un projet électronique.
 
-* Hakizimana Aymar Davy: Ce projet était très intéressant pour moi car il couvre presque tout ce qu'on a vu en IT ("progra en C", "progra en Python) notre plaque ne fonctionne malheureusement pas, mais nous avons essayé de faire de notre mieux pour la rendre fonctionnelle, mais nous avons réalisé que notre PCB n'a pas été fait correctement. 
+* <b>Hakizimana Aymar Davy<b><br>: Ce projet était très intéressant pour moi car il couvre presque tout ce qu'on a vu en IT ("progra en C", "progra en Python) notre plaque ne fonctionne malheureusement pas, mais nous avons essayé de faire de notre mieux pour la rendre fonctionnelle, mais nous avons réalisé que notre PCB n'a pas été fait correctement. 
 
 # Annexes
 
